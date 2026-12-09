@@ -26,7 +26,8 @@ index.html              сторінка
 css/styles.css          стилі
 js/i18n.js              перемикання мови
 i18n/en.json            англійські тексти
-assets/img/             зображення, favicon
+assets/img/             зображення: папки за розділами (intro, heritage, …);
+                        у корені — favicon, og.jpg, linen.jpg (спільні для сайту)
 assets/animations/      «живі» фотографії (назва файлу = підпис)
 assets/pdf/             PDF-версія путівника
 assets/singing.mp4      традиційний спів

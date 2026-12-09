@@ -199,6 +199,26 @@ section {
     padding: 0 20px
 }
 
+/* Chart symbols: the picture, then what it stands for */
+.legend {
+    list-style: none;
+    padding: 0
+}
+
+.legend li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 10px 0
+}
+
+.legend img {
+    flex: none;
+    width: 80px;
+    height: 64px;
+    object-fit: contain
+}
+
 figure {
     margin: 30px auto;
     max-width: 760px;

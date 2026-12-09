@@ -15,6 +15,7 @@
     "appearance": "Appearance",
     "embroidery": "Embroidery techniques",
     "cut": "Cutting pattern",
+    "schemes": "Embroidery charts",
     "styling": "Stylisation",
     "craftswoman": "Craftswomen"
   },
@@ -96,8 +97,8 @@
 
   "appearance": {
     "title": "Appearance",
+    "lead": "Let’s take a look at an everyday women’s shirt from the late 19th to early 20th century, from the village of Mykhailivka, which forms part of the unique museum collection “Folk costume of Novoaidarshchyna, late 19th – early 20th century”, which preserves examples of clothing collected directly within the region.",
     "text": [
-      "Let’s take a look at an everyday women’s shirt from the late 19th to early 20th century, from the village of Mykhailivka, which forms part of the unique museum collection “Folk costume of Novoaidarshchyna, late 19th – early 20th century”, which preserves examples of clothing collected directly within the region.",
       "According to the museum’s descriptions and photographs, it is made from homespun hemp cloth of a natural light colour. This material accurately reflects the nature of traditional peasant clothing: the fabric was made by hand, and the shirt itself had to be durable, comfortable and suitable for prolonged daily wear. This is exactly why the design included a pidtychka — the lower part of the shirt, made from coarser fabric. It could be unstitched, washed or replaced, which significantly extended the lifespan of the main garment. This practice is documented in ethnographic descriptions of women’s clothing from the Luhansk Oblast.",
       "The shirt collar is designed as a gently gathered neckline. Around the neck, the fabric is gathered into fine pleats, giving the top of the shirt its characteristic volume, and is joined to the body by a backstitch. This method of shaping the neckline was not only decorative but also practical — it allowed the width of the neckline to be adjusted and the shirt to be comfortably fitted to the wearer’s figure.",
       "Attention should also be drawn to the collar, which is cinched at the edges with a thin cord; this was due to the simplicity of its manufacture from natural fibres close at hand (flax or hemp), its durability, and the ease with which it could be replaced or maintained, in contrast to scarce metal fastenings or buttons. Furthermore, this design allowed the width of the neckline to be easily adjusted for comfortable breastfeeding (the centre-front slit is quite deep — extending down toward the solar plexus, with the edges finished with a traditional hemstitch) and ensured the neckline remained securely in place during strenuous work. The neckline and centre-front slit are not decorated with embroidery.",
@@ -144,42 +145,35 @@
 
   "cut": {
     "title": "Cutting pattern",
-    "legend": "Symbols:",
     "partsText": "The diagram shows the main parts of the shirt and the decorative elements, which will be useful when recreating it.",
-    "parts": [
-      "obliamivka;",
-      "pleats;",
-      "centre-front slit;",
-      "ties;",
-      "upper sleeve;",
-      "lastka;",
-      "cuff;",
-      "lower sleeve;",
-      "back panel;",
-      "side panel;",
-      "pidtychka."
-    ],
     "scheme": "Diagram",
     "schemeAlt": "Diagram of the shirt with its parts labelled in Ukrainian",
     "piecesText": "The cutting pattern demonstrates the layout and shape of the main parts that make up an everyday woman’s shirt. The diagram will help you recreate the garment’s structure and prepare for its tailoring.",
-    "pieces": [
-      "front panel (1 piece);",
-      "side panel (2 pieces);",
-      "obliamivka (1 piece);",
-      "back panel (1 piece);",
-      "pidtychka;",
-      "lower sleeve (2 pieces);",
-      "lastka (2 pieces);",
-      "upper sleeve (2 pieces);",
-      "cuff (2 pieces)."
-    ],
     "details": "Pattern pieces",
     "detailsAlt": "Cutting pattern: shape and layout of the shirt pieces"
+  },
+
+  "schemes": {
+    "title": "Embroidery charts",
+    "legend": "Symbols:",
+    "backstitch": "backstitch;",
+    "satin": "satin stitch;",
+    "plaited": "plaited Slav stitch;",
+    "cutwork": "cutwork;",
+    "cutworkSatin": "cutwork with satin stitch.",
+    "sleeve": "Sleeve",
+    "sleeveAlt": "Embroidery chart for the sleeve of the everyday shirt",
+    "cuff": "Cuff",
+    "cuffAlt": "Embroidery chart for the cuff"
   },
 
   "styling": {
     "title": "Stylisation",
     "text": "Based on findings regarding an everyday women’s shirt from the late 19th to early 20th century from Mykhailivka village, a stylised contemporary shirt was created in 2026, which was handcrafted from the research findings.",
+    "shirt": "Shirt",
+    "shirtAlt": "Stylised white shirt with cutwork on the sleeves, rotating 360°",
+    "neckline": "Neckline",
+    "necklineAlt": "Gathered neckline of the stylised shirt with a button",
     "sleeve": "Sleeve",
     "sleeveAlt": "Sleeve of the stylised shirt",
     "cuff": "Cuff",
@@ -197,7 +191,7 @@
   },
 
   "afterword": {
-    "label": "Afterword",
+    "title": "Afterword",
     "text": [
       "This guide is the result of the efforts of more than one person. Behind every preserved shirt, every ornament, technique or detail about traditional clothing lies the collective work of researchers, craftspeople and all those who have carefully preserved and passed on this knowledge.",
       "Research into the traditional shirt is, in a sense, a process of mending a broken thread of memory. It is not only the preserved artefacts that are important, but also old photographs, museum descriptions, field notes, family memories, archival materials and the personal accounts, all of which help to reveal the full picture of the tradition.",
@@ -210,8 +204,8 @@
   "team": {
     "title": "The guidebook team",
     "people": [
-      "Idea & Concept by, Compiled by: Yuliia Khatsanovska – Member of The National Union of Folk-Art Masters of Ukraine.",
-      "Cutting Pattern Author, Technical Consultant: Viktoriia Spivak – Member of The National Union of Folk-Art Masters of Ukraine.",
+      "Idea & Concept by, Compiled by: Yuliia Khatsanovska – Master of Folk Art.",
+      "Cutting Pattern Author, Technical Consultant: Viktoriia Spivak – Master of Folk Art.",
       "Reviewer: Nataliia Radchenko – Doctor of Historical Sciences, Uzhhorod National University (UzhNU).",
       "Proofreader: Nataliia Yarysheva – Chief Specialist at the Department of Education, Culture, Youth and Sport of the Executive Committee of Chmyrivka Village Council.",
       "Translator: Kateryna Yakuba – Student at Taras Shevchenko National University of Kyiv.",

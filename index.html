@@ -30,11 +30,12 @@
 
 <body><a class="skip" href="#main" data-i18n="nav.skip">До основного вмісту</a>
     <nav data-i18n-attr="aria-label:nav.label" aria-label="Розділи путівника">
-        <a class="pdf" data-i18n="nav.pdf" hreflang="uk" href="assets/pdf/putivnuk.pdf" download="putivnyk-skrynia-luhanshchyny.pdf">⬇ Путівник (PDF, 58
+        <a class="pdf" data-i18n="nav.pdf" hreflang="uk" href="assets/pdf/putivnuk.pdf"
+            download="putivnyk-skrynia-luhanshchyny.pdf">⬇ Путівник (PDF, 58
             МБ)</a>
         <a class="lang" href="?lang=en" lang="en" hreflang="en" aria-label="English version">EN</a>
-        <button type="button" class="burger" data-i18n-attr="aria-label:nav.menu" aria-expanded="false" aria-controls="menu"
-            aria-label="Меню"><span></span></button>
+        <button type="button" class="burger" data-i18n-attr="aria-label:nav.menu" aria-expanded="false"
+            aria-controls="menu" aria-label="Меню"><span></span></button>
         <div class="links" id="menu">
             <a href="#history" data-i18n="nav.history">Історія краю</a>
             <a href="#tradition" data-i18n="nav.tradition">Традиція</a>
@@ -42,6 +43,7 @@
             <a href="#appearance" data-i18n="nav.appearance">Вигляд</a>
             <a href="#embroidery" data-i18n="nav.embroidery">Техніки вишивки</a>
             <a href="#cut" data-i18n="nav.cut">Крій</a>
+            <a href="#schemes" data-i18n="nav.schemes">Схеми</a>
             <a href="#styling" data-i18n="nav.styling">Стилізація</a>
             <a href="#craftswoman" data-i18n="nav.craftswoman">Майстрині</a>
         </div>
@@ -49,26 +51,31 @@
     <main id="main">
         <header id="intro">
             <aside class="qr" aria-labelledby="qr-title">
-                <a href="assets/img/qr/support.png" target="_blank" rel="noopener"><img src="assets/img/qr/support.png"
-                        width="370" height="362" data-i18n-attr="alt:support.qr" alt="QR-код для підтримки ГО «Сорочка для захисника»"></a>
+                <a href="assets/img/intro/support-qr.png" target="_blank" rel="noopener"><img src="assets/img/intro/support-qr.png"
+                        width="370" height="362" data-i18n-attr="alt:support.qr"
+                        alt="QR-код для підтримки ГО «Сорочка для захисника»"></a>
                 <div>
-                    <p id="qr-title"><strong data-i18n="support.title">Підтримайте ГО «Сорочка для захисника»</strong></p>
-                    <p data-i18n="support.text">Відскануйте QR-код камерою телефона. Якщо ви вже з телефона, натисніть на код, збережіть
+                    <p id="qr-title"><strong data-i18n="support.title">Підтримайте ГО «Сорочка для захисника»</strong>
+                    </p>
+                    <p data-i18n="support.text">Відскануйте QR-код камерою телефона. Якщо ви вже з телефона, натисніть
+                        на код, збережіть
                         зображення та відскануйте його з галереї.</p>
                 </div>
             </aside>
-            <div class="hero"><img class="pattern" id="pattern" src="assets/img/pattern.png" width="360" height="1080"
+            <div class="hero"><img class="pattern" id="pattern" src="assets/img/intro/pattern.png" width="360" height="1080"
                     data-i18n-attr="alt:intro.pattern" alt="Взір — червоно-синій орнамент">
                 <div class="hero-main">
                     <p class="eyebrow" data-i18n="intro.eyebrow">Вишита буденна сорочка · Новоайдарщина</p>
                     <h1 data-i18n="intro.title">СКРИНЯ<br>ЛУГАНЩИНИ</h1>
-                    <figure id="chest"><img src="assets/img/chest.png" width="900" height="600" data-i18n-attr="alt:intro.chestAlt" alt="Старовинна дерев’яна скриня з квітковим розписом">
+                    <figure id="chest"><img src="assets/img/intro/chest.png" width="900" height="600"
+                            data-i18n-attr="alt:intro.chestAlt" alt="Старовинна дерев’яна скриня з квітковим розписом">
                         <figcaption data-i18n="intro.chest">Скриня</figcaption>
                     </figure>
                 </div>
             </div>
             <div class="prose">
-                <p data-i18n="intro.lead">«Скриня Луганщини» — це серія тематичних путівників, покликана відкривати, досліджувати та
+                <p data-i18n="intro.lead">«Скриня Луганщини» — це серія тематичних путівників, покликана відкривати,
+                    досліджувати та
                     популяризувати традиційну культуру Луганської області, зберігати пам’ять про її історію, людей,
                     побут і мистецьку спадщину.</p>
                 <details data-i18n="intro.text">
@@ -150,8 +157,9 @@
                     зв’язок із людьми, розсіяними війною по Україні.</p>
             </div>
             <figure id="novoaydar-sounds" class="sound">
-                <figcaption data-i18n="history.sounds">Звуки Новоайдарщини</figcaption><audio controls preload="none" src="assets/sounds.mp3"
-                    data-i18n-attr="aria-label:history.sounds" aria-label="Звуки Новоайдарщини"></audio>
+                <figcaption data-i18n="history.sounds">Звуки Новоайдарщини</figcaption><audio controls preload="none"
+                    src="assets/sounds.mp3" data-i18n-attr="aria-label:history.sounds"
+                    aria-label="Звуки Новоайдарщини"></audio>
             </figure>
             <div class="grid live-grid">
                 <figure id="baraniachi-loby"><video class="live" controls muted loop playsinline preload="none"
@@ -160,17 +168,19 @@
                     <figcaption data-i18n="history.loby">Баранячі лоби</figcaption>
                 </figure>
                 <figure id="baraniachi-loby-view"><video class="live" controls muted loop playsinline preload="none"
-                        width="1080" height="1442" data-i18n-attr="aria-label:history.lobyView" aria-label="Вид з баранячих лобів"
+                        width="1080" height="1442" data-i18n-attr="aria-label:history.lobyView"
+                        aria-label="Вид з баранячих лобів"
                         src="assets/animations/Вид%20з%20баранячих%20лобів.mp4"></video>
                     <figcaption data-i18n="history.lobyView">Вид з баранячих лобів</figcaption>
                 </figure>
                 <figure id="family"><video class="live" controls muted loop playsinline preload="none" width="1080"
-                        height="1358" data-i18n-attr="aria-label:history.family" aria-label="Родина" src="assets/animations/Родина.mp4"></video>
+                        height="1358" data-i18n-attr="aria-label:history.family" aria-label="Родина"
+                        src="assets/animations/Родина.mp4"></video>
                     <figcaption data-i18n="history.family">Родина</figcaption>
                 </figure>
                 <figure id="folk-ensemble"><video class="live" controls muted loop playsinline preload="none"
-                        width="1524" height="1080" data-i18n-attr="aria-label:history.ensemble" aria-label="Фольклорний ансамбль"
-                        src="assets/animations/Фольклорний%20ансамбль.mp4"></video>
+                        width="1524" height="1080" data-i18n-attr="aria-label:history.ensemble"
+                        aria-label="Фольклорний ансамбль" src="assets/animations/Фольклорний%20ансамбль.mp4"></video>
                     <figcaption data-i18n="history.ensemble">Фольклорний ансамбль</figcaption>
                 </figure>
             </div>
@@ -208,12 +218,14 @@
                     конопляній буденці, яка через пісню передавала матері звістку про своє замучене життя.</p>
             </div>
             <figure id="traditional-singing" class="player"><video controls preload="metadata" playsinline
-                    data-i18n-attr="aria-label:tradition.singing" aria-label="Традиційний спів" src="assets/singing.mp4"></video>
+                    data-i18n-attr="aria-label:tradition.singing" aria-label="Традиційний спів"
+                    src="assets/singing.mp4"></video>
                 <figcaption data-i18n="tradition.singing">Традиційний спів</figcaption>
             </figure>
             <div class="prose lyrics">
                 <h3 data-i18n="tradition.lyricsTitle">Текст пісні</h3>
-                <p data-i18n="tradition.lyrics">Ой з-за гори вітер повіває,<br>Мати дочку ой про життя питає.<br>Мати дочку ой про життя
+                <p data-i18n="tradition.lyrics">Ой з-за гори вітер повіває,<br>Мати дочку ой про життя питає.<br>Мати
+                    дочку ой про життя
                     питає.<br>Спитай, мати, ой сірого й утяти,<br>Сіре утя ой на морі ночує,<br>Воно ж моє усе горе
                     чує.<br>Перве горе – ой свекруха лихая,<br>Друге горе – дитина малая,<br>Третє горе – ой ревнивий
                     милий мой.<br>Милий мій гуляє,<br>Їде в поле орати,<br>Мене бере волів погяняти.</p>
@@ -245,96 +257,131 @@
                     відвідати залу музею в будь-який час, попри тимчасову окупацію регіону, бо ця цифрова експозиція
                     зберігає відкритий доступ до унікальних вишиванок та автентичного вбрання краю, даючи змогу
                     роздивитися їх у деталях з будь-якого куточка світу.</p>
-                <p><a data-i18n="heritage.tour" href="https://travelbox.in.ua/luganskregion/">Віртуальний 3D-тур «Народний костюм Новоайдарщини
+                <p><a data-i18n="heritage.tour" href="https://travelbox.in.ua/luganskregion/">Віртуальний 3D-тур
+                        «Народний костюм Новоайдарщини
                         ХІХ–ХХ століття»</a></p>
             </div>
-            <figure id="exhibition"><img src="assets/img/exhibition.jpg" width="1009" height="792" data-i18n-attr="alt:heritage.exhibitionAlt" alt="Експозиція традиційного вбрання Новоайдарщини в музеї"
-                    loading="lazy">
+            <figure id="exhibition"><img src="assets/img/heritage/exhibition.jpg" width="1009" height="792"
+                    data-i18n-attr="alt:heritage.exhibitionAlt"
+                    alt="Експозиція традиційного вбрання Новоайдарщини в музеї" loading="lazy">
                 <figcaption data-i18n="heritage.exhibition">Експозиція</figcaption>
             </figure>
         </section>
         <section id="appearance" aria-labelledby="appearance-title">
             <h2 id="appearance-title" data-i18n="appearance.title">Вигляд</h2>
-            <div class="prose" data-i18n="appearance.text">
-                <p>Розглянемо буденну жіночу сорочку кінця ХІХ — початку ХХ століття із с. Михайлівка, яка є частиною
+            <div class="prose">
+                <p data-i18n="appearance.lead">Розглянемо буденну жіночу сорочку кінця ХІХ — початку ХХ століття із с.
+                    Михайлівка, яка є частиною
                     унікальної музейної колекції «Народний костюм Новоайдарщини кінця ХІХ – початку ХХ століття», що
                     зберігала зразки одягу, зібрані безпосередньо на території краю.</p>
-                <p>За описами музею та фото її основою є конопляне домоткане полотно природного світлого кольору. Такий
-                    матеріал добре передає характер традиційного селянського одягу: тканину виготовляли власноруч, а
-                    сама сорочка мала бути міцною, зручною та придатною до тривалого щоденного використання. Саме тому в
-                    конструкції передбачалася підтичка — нижня частина сорочки, виготовлена з грубішого полотна. Її
-                    можна було відпороти, випрати або замінити, що значно подовжувало термін служби основного виробу.
-                    Така практика зафіксована в етнографічних описах жіночого одягу Луганщини.</p>
-                <p>Комір сорочки виконаний у вигляді м&#x27;якої призбираної горловини. Біля шиї тканина зібрана в
-                    дрібні складки, завдяки чому верх сорочки набуває характерної об&#x27;ємності, з’єднаний зі станом
-                    стебнівкою. Такий спосіб оформлення горловини був не лише декоративним, а й практичним — дозволяв
-                    регулювати ширину вирізу та зручно пристосовувати сорочку до фігури.</p>
-                <p>Слід також звернути увагу, що комір з країв стягнутий тонкою мотузкою, що зумовлено простотою її
-                    виготовлення з підручних натуральних волокон (льону чи конопель), міцністю та легкістю в заміні чи
-                    догляді на відміну від дефіцитних металевих застібок чи гудзиків. Крім того, така конструкція
-                    дозволяла легко регулювати ширину вирізу для зручного годування груддю (пазушний розріз доволі
-                    глибокий — орієнтовно нижче сонячного сплетіння, краї оброблені технікою «підгин прутиком»), та
-                    надійно фіксувати горловину під час активної праці. Горловина та пазушний розріз не оздоблені
-                    вишивкою.</p>
-                <p>Особливо промовистою є конструкція рукава. Він широкий, вільний, а в зоні плеча переходить у
-                    декоративно оформлену ділянку без уставки, пухлики відсутні, знизу зібраний у складки. Саме тут
-                    використано техніку вирізування з заповненням, доповнену вишивкою настилуванням «білим по білому»,
-                    ретязем. На відміну від яскравих поліхромних сорочок Луганщини, де орнамент часто виконували
-                    червоними, синіми або чорними нитками, цей виріб демонструє іншу естетику — стриману, графічну й
-                    надзвичайно тонку. Взагалі для вишивки Луганщини характерне використання грубих, об’ємних ниток, які
-                    робили геометричні та рослинні візерунки виразно рельєфними. Таке настилання створювало ефектне
-                    чергування світла й тіні, завдяки чому орнамент візуально підіймався над білим полотном сорочки та
-                    здавався пишним і масивним.</p>
-                <p>Техніка вирізування особливо цікава тим, що орнамент утворюється не лише нанесенням нитки на поверхню
-                    тканини. Частина ниток полотна вилучається, а ті, що залишаються, додатково обшиваються та
-                    закріплюються. У результаті виникає ажурний геометричний рисунок. На світлому полотні він
-                    сприймається майже як мереживо — звідси особлива легкість сорочки, попри її досить щільну тканину.
-                </p>
-                <p>Манжет вузький, оздоблений вишитим геометричним орнаментом, з’єднаний з рукавом по краях стебнівкою.
-                </p>
-                <p>Важливий конструктивний елемент традиційного крою, який вшивали під пахву для з&#x27;єднання рукава з
-                    основним полотном — ластка (невеликий ромбоподібний шматочок тканини). Вона забезпечувала додаткову
-                    свободу рухів під час польових робіт та щоденної праці, а також знімала надмірне навантаження на шви
-                    в зоні пахви, запобігаючи розривам тканини.</p>
-                <p>Не менш важливим є змережування швом «городки», яким з&#x27;єднані окремі деталі виробу. Саме ручне
-                    з&#x27;єднання деталей змережуванням є однією з характерних рис описаного михайлівського зразка.</p>
-                <p>Поділ сорочки оздоблений мережкою, завдяки чому композиція набуває завершеності (вид мережки
-                    встановити наразі складно через розмитість фото).</p>
-                <p>Ця сорочка особливо цінна тим, що демонструє іншу сторону вишивальної традиції Луганщини. Луганські
-                    сорочки не можна зводити лише до відомої сьогодні червоно — чорної гами. У музейних матеріалах
-                    Новоайдарщини зафіксовані різні варіанти оздоблення: від поліхромної вишивки хрестиком і гладдю до
-                    дуже тонкого білого ажурного шитва. Для святкових сорочок окремих сіл характерним було оздоблення
-                    рукавів, плечової лінії та манжетів; водночас існували й зразки, де головним декоративним засобом
-                    ставало саме біле по білому.</p>
-                <p>Це важливо для розуміння локальної культури Новоайдарщини. Етнографічна традиція краю формувалася під
-                    впливом різних груп населення — на території району жили нащадки запорозьких і донських козаків,
-                    переселенці з різних українських та російських губерній, а згодом і лемки. Тому місцевий традиційний
-                    одяг не є одноманітним: у ньому можна простежити різні техніки, матеріали, способи крою та
-                    декоративні прийоми.</p>
-                <p>Саме тому кожна така сорочка — це не просто предмет одягу, а своєрідне джерело історії заселення
-                    краю. За технікою її виконання, матеріалом і характером декору можна досліджувати, як взаємодіяли
-                    різні традиції та як майстрині Новоайдарщини переосмислювали їх у власній роботі.</p>
-                <p>Сьогодні цей зразок має ще одне значення. Він належить до тієї частини культурної спадщини
-                    Новоайдарщини, яка стала особливо вразливою через російську окупацію Луганщини. Тому музейна
-                    фотографія, опис і відтворення такої сорочки фактично стають способом зберегти пам&#x27;ять про
-                    конкретне село, конкретну локальну традицію та майстерність жінок, які її створювали. У 2026 році цю
-                    відтворену жіночу сорочку з Михайлівки вже публічно презентували на Арт-івенті «Вишивана Луганщина»
-                    та виставці «Врятована спадщина» як частину традицій Новоайдарської громади.</p>
+                <details data-i18n="appearance.text">
+                    <summary data-i18n="intro.more">Читати далі…</summary>
+                    <p>За описами музею та фото її основою є конопляне домоткане полотно природного світлого кольору.
+                        Такий
+                        матеріал добре передає характер традиційного селянського одягу: тканину виготовляли власноруч, а
+                        сама сорочка мала бути міцною, зручною та придатною до тривалого щоденного використання. Саме
+                        тому в
+                        конструкції передбачалася підтичка — нижня частина сорочки, виготовлена з грубішого полотна. Її
+                        можна було відпороти, випрати або замінити, що значно подовжувало термін служби основного
+                        виробу.
+                        Така практика зафіксована в етнографічних описах жіночого одягу Луганщини.</p>
+                    <p>Комір сорочки виконаний у вигляді м&#x27;якої призбираної горловини. Біля шиї тканина зібрана в
+                        дрібні складки, завдяки чому верх сорочки набуває характерної об&#x27;ємності, з’єднаний зі
+                        станом
+                        стебнівкою. Такий спосіб оформлення горловини був не лише декоративним, а й практичним —
+                        дозволяв
+                        регулювати ширину вирізу та зручно пристосовувати сорочку до фігури.</p>
+                    <p>Слід також звернути увагу, що комір з країв стягнутий тонкою мотузкою, що зумовлено простотою її
+                        виготовлення з підручних натуральних волокон (льону чи конопель), міцністю та легкістю в заміні
+                        чи
+                        догляді на відміну від дефіцитних металевих застібок чи гудзиків. Крім того, така конструкція
+                        дозволяла легко регулювати ширину вирізу для зручного годування груддю (пазушний розріз доволі
+                        глибокий — орієнтовно нижче сонячного сплетіння, краї оброблені технікою «підгин прутиком»), та
+                        надійно фіксувати горловину під час активної праці. Горловина та пазушний розріз не оздоблені
+                        вишивкою.</p>
+                    <p>Особливо промовистою є конструкція рукава. Він широкий, вільний, а в зоні плеча переходить у
+                        декоративно оформлену ділянку без уставки, пухлики відсутні, знизу зібраний у складки. Саме тут
+                        використано техніку вирізування з заповненням, доповнену вишивкою настилуванням «білим по
+                        білому»,
+                        ретязем. На відміну від яскравих поліхромних сорочок Луганщини, де орнамент часто виконували
+                        червоними, синіми або чорними нитками, цей виріб демонструє іншу естетику — стриману, графічну й
+                        надзвичайно тонку. Взагалі для вишивки Луганщини характерне використання грубих, об’ємних ниток,
+                        які
+                        робили геометричні та рослинні візерунки виразно рельєфними. Таке настилання створювало ефектне
+                        чергування світла й тіні, завдяки чому орнамент візуально підіймався над білим полотном сорочки
+                        та
+                        здавався пишним і масивним.</p>
+                    <p>Техніка вирізування особливо цікава тим, що орнамент утворюється не лише нанесенням нитки на
+                        поверхню
+                        тканини. Частина ниток полотна вилучається, а ті, що залишаються, додатково обшиваються та
+                        закріплюються. У результаті виникає ажурний геометричний рисунок. На світлому полотні він
+                        сприймається майже як мереживо — звідси особлива легкість сорочки, попри її досить щільну
+                        тканину.
+                    </p>
+                    <p>Манжет вузький, оздоблений вишитим геометричним орнаментом, з’єднаний з рукавом по краях
+                        стебнівкою.
+                    </p>
+                    <p>Важливий конструктивний елемент традиційного крою, який вшивали під пахву для з&#x27;єднання
+                        рукава з
+                        основним полотном — ластка (невеликий ромбоподібний шматочок тканини). Вона забезпечувала
+                        додаткову
+                        свободу рухів під час польових робіт та щоденної праці, а також знімала надмірне навантаження на
+                        шви
+                        в зоні пахви, запобігаючи розривам тканини.</p>
+                    <p>Не менш важливим є змережування швом «городки», яким з&#x27;єднані окремі деталі виробу. Саме
+                        ручне
+                        з&#x27;єднання деталей змережуванням є однією з характерних рис описаного михайлівського зразка.
+                    </p>
+                    <p>Поділ сорочки оздоблений мережкою, завдяки чому композиція набуває завершеності (вид мережки
+                        встановити наразі складно через розмитість фото).</p>
+                    <p>Ця сорочка особливо цінна тим, що демонструє іншу сторону вишивальної традиції Луганщини.
+                        Луганські
+                        сорочки не можна зводити лише до відомої сьогодні червоно — чорної гами. У музейних матеріалах
+                        Новоайдарщини зафіксовані різні варіанти оздоблення: від поліхромної вишивки хрестиком і гладдю
+                        до
+                        дуже тонкого білого ажурного шитва. Для святкових сорочок окремих сіл характерним було
+                        оздоблення
+                        рукавів, плечової лінії та манжетів; водночас існували й зразки, де головним декоративним
+                        засобом
+                        ставало саме біле по білому.</p>
+                    <p>Це важливо для розуміння локальної культури Новоайдарщини. Етнографічна традиція краю формувалася
+                        під
+                        впливом різних груп населення — на території району жили нащадки запорозьких і донських козаків,
+                        переселенці з різних українських та російських губерній, а згодом і лемки. Тому місцевий
+                        традиційний
+                        одяг не є одноманітним: у ньому можна простежити різні техніки, матеріали, способи крою та
+                        декоративні прийоми.</p>
+                    <p>Саме тому кожна така сорочка — це не просто предмет одягу, а своєрідне джерело історії заселення
+                        краю. За технікою її виконання, матеріалом і характером декору можна досліджувати, як
+                        взаємодіяли
+                        різні традиції та як майстрині Новоайдарщини переосмислювали їх у власній роботі.</p>
+                    <p>Сьогодні цей зразок має ще одне значення. Він належить до тієї частини культурної спадщини
+                        Новоайдарщини, яка стала особливо вразливою через російську окупацію Луганщини. Тому музейна
+                        фотографія, опис і відтворення такої сорочки фактично стають способом зберегти пам&#x27;ять про
+                        конкретне село, конкретну локальну традицію та майстерність жінок, які її створювали. У 2026
+                        році цю
+                        відтворену жіночу сорочку з Михайлівки вже публічно презентували на Арт-івенті «Вишивана
+                        Луганщина»
+                        та виставці «Врятована спадщина» як частину традицій Новоайдарської громади.</p>
+                </details>
             </div>
             <div class="grid shirt-grid">
-                <figure id="everyday-shirt"><img src="assets/img/shirt.jpg" width="1224" height="1848"
-                        data-i18n-attr="alt:appearance.shirtAlt" alt="Жіноча вишита буденна сорочка з Новоайдарщини" loading="lazy">
+                <figure id="everyday-shirt"><img src="assets/img/appearance/shirt.jpg" width="1224" height="1848"
+                        data-i18n-attr="alt:appearance.shirtAlt" alt="Жіноча вишита буденна сорочка з Новоайдарщини"
+                        loading="lazy">
                     <figcaption data-i18n="appearance.shirt">Буденна сорочка</figcaption>
                 </figure>
-                <figure id="neckline"><img src="assets/img/neckline.jpg" width="1823" height="918" data-i18n-attr="alt:appearance.necklineAlt" alt="Горловина вишитої буденної сорочки"
+                <figure id="neckline"><img src="assets/img/appearance/neckline.jpg" width="1823" height="918"
+                        data-i18n-attr="alt:appearance.necklineAlt" alt="Горловина вишитої буденної сорочки"
                         loading="lazy">
                     <figcaption data-i18n="appearance.neckline">Горловина</figcaption>
                 </figure>
-                <figure id="cuff"><img src="assets/img/cuff.jpg" width="1565" height="1935" data-i18n-attr="alt:appearance.cuffAlt" alt="Манжет вишитої буденної сорочки" loading="lazy">
+                <figure id="cuff"><img src="assets/img/appearance/cuff.jpg" width="1565" height="1935"
+                        data-i18n-attr="alt:appearance.cuffAlt" alt="Манжет вишитої буденної сорочки" loading="lazy">
                     <figcaption data-i18n="appearance.cuff">Манжет</figcaption>
                 </figure>
-                <figure id="sleeve"><img src="assets/img/sleeve.jpg" width="1997" height="1632" data-i18n-attr="alt:appearance.sleeveAlt" alt="Рукав вишитої буденної сорочки"
-                        loading="lazy">
+                <figure id="sleeve"><img src="assets/img/appearance/sleeve.jpg" width="1997" height="1632"
+                        data-i18n-attr="alt:appearance.sleeveAlt" alt="Рукав вишитої буденної сорочки" loading="lazy">
                     <figcaption data-i18n="appearance.sleeve">Рукав</figcaption>
                 </figure>
             </div>
@@ -365,22 +412,24 @@
                     нагадує зубці частоколу.</p>
             </div>
             <div class="grid">
-                <figure><img src="assets/img/vishivka-techniques/техніка%20на%20праву%20руку.jpeg" width="904"
-                        height="1280" data-i18n-attr="alt:embroidery.rightAlt" alt="Схеми настилування, стебнівки, прутика та ретязю під праву руку"
-                        loading="lazy">
+                <figure><img src="assets/img/embroidery/embroidery-stitches-right-handed.jpeg" width="904"
+                        height="1280" data-i18n-attr="alt:embroidery.rightAlt"
+                        alt="Схеми настилування, стебнівки, прутика та ретязю під праву руку" loading="lazy">
                     <figcaption data-i18n="embroidery.right">Техніка на праву руку</figcaption>
                 </figure>
-                <figure><img src="assets/img/vishivka-techniques/техніки%20на%20ліву%20руку.jpeg" width="904"
-                        height="1280" data-i18n-attr="alt:embroidery.leftAlt" alt="Схеми настилування, стебнівки, прутика та ретязю під ліву руку"
-                        loading="lazy">
+                <figure><img src="assets/img/embroidery/embroidery-stitches-left-handed.jpeg" width="904"
+                        height="1280" data-i18n-attr="alt:embroidery.leftAlt"
+                        alt="Схеми настилування, стебнівки, прутика та ретязю під ліву руку" loading="lazy">
                     <figcaption data-i18n="embroidery.left">Техніки на ліву руку</figcaption>
                 </figure>
-                <figure><img src="assets/img/vishivka-techniques/вирізування.jpeg" width="904" height="1280"
-                        data-i18n-attr="alt:embroidery.cutworkAlt" alt="Покрокова схема вирізування, 12 кроків" loading="lazy">
+                <figure><img src="assets/img/embroidery/cutwork-step-by-step.jpeg" width="904" height="1280"
+                        data-i18n-attr="alt:embroidery.cutworkAlt" alt="Покрокова схема вирізування, 12 кроків"
+                        loading="lazy">
                     <figcaption data-i18n="embroidery.cutwork">Вирізування</figcaption>
                 </figure>
-                <figure><img src="assets/img/vishivka-techniques/змережування.jpeg" width="904" height="1280"
-                        data-i18n-attr="alt:embroidery.joiningAlt" alt="Схема змережування городками під праву та ліву руку" loading="lazy">
+                <figure><img src="assets/img/embroidery/horodky-joining-stitch.jpeg" width="904" height="1280"
+                        data-i18n-attr="alt:embroidery.joiningAlt"
+                        alt="Схема змережування городками під праву та ліву руку" loading="lazy">
                     <figcaption data-i18n="embroidery.joining">Змережування</figcaption>
                 </figure>
             </div>
@@ -388,63 +437,79 @@
         <section id="cut" aria-labelledby="cut-title">
             <h2 id="cut-title" data-i18n="cut.title">Крій</h2>
             <div class="prose">
-                <p data-i18n="cut.partsText">На схемі позначено основні частини сорочки та елементи їхнього оздоблення, що стануть у пригоді під
+                <p data-i18n="cut.partsText">На схемі позначено основні частини сорочки та елементи їхнього оздоблення,
+                    що стануть у пригоді під
                     час відтворення.</p>
-                <h3 data-i18n="cut.legend">Умовні позначення:</h3>
-                <ul data-i18n="cut.parts">
-                    <li>облямівка;</li>
-                    <li>збирки;</li>
-                    <li>пазушний розріз;</li>
-                    <li>завязки;</li>
-                    <li>верхня частина рукава;</li>
-                    <li>ластка;</li>
-                    <li>манжет;</li>
-                    <li>нижня частина рукава;</li>
-                    <li>спинка;</li>
-                    <li>бокова частина стана;</li>
-                    <li>підтичка.</li>
-                </ul>
             </div>
-            <figure class="tall"><img src="assets/img/krii/схема.jpeg" width="904" height="1280"
+            <figure class="tall"><img src="assets/img/cut/shirt-parts-diagram.jpeg" width="904" height="1280"
                     data-i18n-attr="alt:cut.schemeAlt" alt="Схема сорочки з підписаними частинами" loading="lazy">
                 <figcaption data-i18n="cut.scheme">Схема</figcaption>
             </figure>
             <div class="prose">
-                <p data-i18n="cut.piecesText">Схема крою демонструє розташування та форму основних деталей, з яких складається буденна жіноча
+                <p data-i18n="cut.piecesText">Схема крою демонструє розташування та форму основних деталей, з яких
+                    складається буденна жіноча
                     сорочка. Схема допоможе відтворити конструкцію сорочки та підготуватися до її пошиття.</p>
-                <h3 data-i18n="cut.legend">Умовні позначення:</h3>
-                <ul data-i18n="cut.pieces">
-                    <li>перед (1 деталь);</li>
-                    <li>бокова частина (2 деталі);</li>
-                    <li>облямівка (1 деталь);</li>
-                    <li>спинка (1 деталь);</li>
-                    <li>підтичка;</li>
-                    <li>нижня частина рукава (2 деталі);</li>
-                    <li>ластка (2 деталі);</li>
-                    <li>верхня частина рукава (2 деталі);</li>
-                    <li>манжет (2 деталі).</li>
+            </div>
+            <figure class="wide"><img src="assets/img/cut/shirt-cutting-pattern.jpg" width="1280" height="904"
+                    data-i18n-attr="alt:cut.detailsAlt" alt="Схема крою: форма та розташування деталей сорочки"
+                    loading="lazy">
+                <figcaption data-i18n="cut.details">Деталі</figcaption>
+            </figure>
+        </section>
+        <section id="schemes" aria-labelledby="schemes-title">
+            <h2 id="schemes-title" data-i18n="schemes.title">Схеми</h2>
+            <div class="prose">
+                <h3 data-i18n="schemes.legend">Умовні позначення:</h3>
+                <ul class="legend">
+                    <li><img src="assets/img/schemes/legend/backstitch.png" width="160" height="100" alt="">
+                        <span data-i18n="schemes.backstitch">стебнівка;</span></li>
+                    <li><img src="assets/img/schemes/legend/satin-stitch.png" width="157" height="88" alt="">
+                        <span data-i18n="schemes.satin">настилування;</span></li>
+                    <li><img src="assets/img/schemes/legend/plaited-slav-stitch.png" width="180" height="67" alt="">
+                        <span data-i18n="schemes.plaited">ретязь;</span></li>
+                    <li><img src="assets/img/schemes/legend/cutwork.png" width="159" height="160" alt="">
+                        <span data-i18n="schemes.cutwork">вирізування;</span></li>
+                    <li><img src="assets/img/schemes/legend/cutwork-with-satin-stitch.png" width="160" height="153" alt="">
+                        <span data-i18n="schemes.cutworkSatin">вирізування з настилуванням.</span></li>
                 </ul>
             </div>
-            <figure class="wide"><img src="assets/img/krii/деталі.jpeg" width="1280" height="904"
-                    data-i18n-attr="alt:cut.detailsAlt" alt="Схема крою: форма та розташування деталей сорочки" loading="lazy">
-                <figcaption data-i18n="cut.details">Деталі</figcaption>
+            <figure class="wide"><img src="assets/img/schemes/sleeve-embroidery-chart.jpg" width="1600" height="933"
+                    data-i18n-attr="alt:schemes.sleeveAlt" alt="Схема вишивки рукава буденної сорочки" loading="lazy">
+                <figcaption data-i18n="schemes.sleeve">Рукав</figcaption>
+            </figure>
+            <figure class="wide"><img src="assets/img/schemes/cuff-embroidery-chart.jpg" width="1600" height="246"
+                    data-i18n-attr="alt:schemes.cuffAlt" alt="Схема вишивки манжета" loading="lazy">
+                <figcaption data-i18n="schemes.cuff">Манжет</figcaption>
             </figure>
         </section>
         <section id="styling" aria-labelledby="styling-title">
             <h2 id="styling-title" data-i18n="styling.title">Стилізація</h2>
             <div class="prose">
-                <p data-i18n="styling.text">За матеріалами про буденну жіночу сорочку кінця ХІХ — початку ХХ століття з с. Михайлівка, у 2026
+                <p data-i18n="styling.text">За матеріалами про буденну жіночу сорочку кінця ХІХ — початку ХХ століття з
+                    с. Михайлівка, у 2026
                     році було створено стилізовану сучасну сорочку, яка зібрана вручну на основі проведеного
                     дослідження.</p>
             </div>
-            <figure class="wide"><img src="assets/img/style/рукав.jpg" width="1600" height="933"
-                    data-i18n-attr="alt:styling.sleeveAlt" alt="Рукав стилізованої сорочки" loading="lazy">
-                <figcaption data-i18n="styling.sleeve">Рукав</figcaption>
-            </figure>
-            <figure class="wide"><img src="assets/img/style/манжет.jpg" width="1600" height="246"
-                    data-i18n-attr="alt:styling.cuffAlt" alt="Манжет стилізованої сорочки" loading="lazy">
-                <figcaption data-i18n="styling.cuff">Манжет</figcaption>
-            </figure>
+            <div class="grid shirt-grid">
+                <figure><img src="assets/img/styling/stylised-shirt-360.gif" width="499" height="499"
+                        data-i18n-attr="alt:styling.shirtAlt"
+                        alt="Стилізована біла сорочка з вирізуванням на рукавах, оберт на 360°" loading="lazy">
+                    <figcaption data-i18n="styling.shirt">Сорочка</figcaption>
+                </figure>
+                <figure><img src="assets/img/styling/stylised-shirt-neckline.jpg" width="3600" height="2400"
+                        data-i18n-attr="alt:styling.necklineAlt"
+                        alt="Призбирана горловина стилізованої сорочки з ґудзиком" loading="lazy">
+                    <figcaption data-i18n="styling.neckline">Горловина</figcaption>
+                </figure>
+                <figure><img src="assets/img/styling/stylised-shirt-sleeve.jpg" width="3600" height="2400"
+                        data-i18n-attr="alt:styling.sleeveAlt" alt="Рукав стилізованої сорочки" loading="lazy">
+                    <figcaption data-i18n="styling.sleeve">Рукав</figcaption>
+                </figure>
+                <figure><img src="assets/img/styling/stylised-shirt-cuff.jpg" width="3366" height="2244"
+                        data-i18n-attr="alt:styling.cuffAlt" alt="Манжет стилізованої сорочки" loading="lazy">
+                    <figcaption data-i18n="styling.cuff">Манжет</figcaption>
+                </figure>
+            </div>
             <figure id="shirt-360" class="spin">
                 <div class="Sirv"
                     data-src="https://sergiokubik.sirv.com/WP_kocka.com.ua/20261122_Khatsanovska/20261122_Khatsanovska.spin">
@@ -470,12 +535,13 @@
                     ретельно вишитими рядками. Вироби цієї майстрині були першими в колекції музею.</p>
             </div>
             <figure id="ksenia-kharchenko" class="portrait"><video class="live" controls muted loop playsinline
-                    preload="none" width="1080" height="1632" data-i18n-attr="aria-label:craftswoman.portrait" aria-label="Ксенія Харченко"
-                    src="assets/animations/Ксенія%20Харченко.mp4"></video>
+                    preload="none" width="1080" height="1632" data-i18n-attr="aria-label:craftswoman.portrait"
+                    aria-label="Ксенія Харченко" src="assets/animations/Ксенія%20Харченко.mp4"></video>
                 <figcaption data-i18n="craftswoman.portrait">Ксенія Харченко</figcaption>
             </figure>
         </section>
-        <section id="afterword" data-i18n-attr="aria-label:afterword.label" aria-label="Післямова">
+        <section id="afterword" aria-labelledby="afterword-title">
+            <h2 id="afterword-title" data-i18n="afterword.title">Післямова</h2>
             <div class="prose" data-i18n="afterword.text">
                 <p>Цей путівник — результат праці не однієї людини. За кожною збереженою сорочкою, кожним орнаментом,
                     технікою чи відомостями про традиційний одяг стоїть велика спільна робота дослідників і дослідниць,
@@ -498,9 +564,8 @@
         <section id="team" aria-labelledby="team-title">
             <h2 id="team-title" data-i18n="team.title">Над путівником працювали</h2>
             <div class="prose" data-i18n="team.people">
-                <p>Авторка ідеї та укладачка — Юлія Хацановська, членкиня Національної спілки майстрів України.</p>
-                <p>Авторка схем крою та технічна консультантка — Вікторія Співак, членкиня Національної спілки майстрів
-                    України.</p>
+                <p>Авторка ідеї та укладачка — Юлія Хацановська, майстриня народної творчості.</p>
+                <p>Авторка схем крою та технічна консультантка — Вікторія Співак, майстриня народної творчості.</p>
                 <p>Рецензентка — Наталія Радченко, докторка історичних наук Ужгородського національного університету.
                 </p>
                 <p>Коректорка — Наталія Яришева, головна спеціалістка відділу освіти, культури, молоді та спорту
@@ -520,17 +585,21 @@
                 <p>За можливість творити — Збройним Силам України.</p>
             </div>
             <ul class="logos" data-i18n-attr="aria-label:team.partners" aria-label="Партнери">
-                <li><img src="assets/img/partners/partner1.jpeg" width="1440" height="1440"
-                        data-i18n-attr="alt:team.partner1" alt="Чмирівська об’єднана територіальна громада" loading="lazy"></li>
-                <li><img src="assets/img/partners/partner2.jpeg" width="1600" height="1600"
-                        data-i18n-attr="alt:team.partner2" alt="Краєзнавчий музей Новоайдарської селищної ради" loading="lazy"></li>
-                <li><img src="assets/img/partners/partner3.jpeg" width="960" height="960"
-                        data-i18n-attr="alt:team.partner3" alt="Сіверськодонецька районна державна адміністрація" loading="lazy"></li>
+                <li><img src="assets/img/team/partner1.jpeg" width="1440" height="1440"
+                        data-i18n-attr="alt:team.partner1" alt="Чмирівська об’єднана територіальна громада"
+                        loading="lazy"></li>
+                <li><img src="assets/img/team/partner2.jpeg" width="1600" height="1600"
+                        data-i18n-attr="alt:team.partner2" alt="Краєзнавчий музей Новоайдарської селищної ради"
+                        loading="lazy"></li>
+                <li><img src="assets/img/team/partner3.jpeg" width="960" height="960"
+                        data-i18n-attr="alt:team.partner3" alt="Сіверськодонецька районна державна адміністрація"
+                        loading="lazy"></li>
             </ul>
         </section>
         <footer>
             <a href="#intro" data-i18n="footer.top">До початку ↑</a>
-            <p class="copyright" data-i18n="footer.copyright">© 2026 «Скриня Луганщини». Усі права захищені. Тексти, фото, відео та схеми можна
+            <p class="copyright" data-i18n="footer.copyright">© 2026 «Скриня Луганщини». Усі права захищені. Тексти,
+                фото, відео та схеми можна
                 використовувати лише з дозволу правовласників. Права на окремі матеріали належать їхнім авторам.</p>
         </footer>
     </main>
