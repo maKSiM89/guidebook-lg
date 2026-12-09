@@ -2,6 +2,11 @@
     box-sizing: border-box
 }
 
+/* Set by js/i18n.js while the translation loads */
+.translating body {
+    visibility: hidden
+}
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: calc(var(--nav-h, 4rem) + 1rem)
@@ -104,6 +109,12 @@ nav a.pdf {
 
 nav a.pdf:hover {
     background: #6d2216
+}
+
+nav a.lang {
+    justify-content: center;
+    min-width: 44px;
+    border: 2px solid #76513a
 }
 
 .links {
@@ -549,5 +560,13 @@ footer {
 
     .logos {
         gap: 12px
+    }
+}
+
+/* The smallest phones: PDF, language and burger stay on one line */
+@media (max-width: 350px) {
+    nav a.pdf {
+        padding: 0 8px;
+        font-size: .78rem
     }
 }
